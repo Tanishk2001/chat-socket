@@ -16,6 +16,11 @@ body {
   display: grid;
   place-items: center;
   background-color: #ebebeb;
+  background-image: url('bg1.avif');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
 .title {
@@ -136,6 +141,8 @@ body {
 }
 
 .clients-total {
-  margin: 20px 0;
-  color: #7e7e7e;
+ margin: 20px 0;
+  color: #000000;
+  font-weight: 700;
+  font-size: 28px;
 }
